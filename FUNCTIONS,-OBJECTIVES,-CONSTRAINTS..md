@@ -1,3 +1,4 @@
+The AUTOMATIC MASSAGING MACHINE we have as our project has been divided on the basis of functions, objectives and contraints.
 |SR.NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONTRAINTS|
 |---------|-------|---------|--------|----------|--------|
 |1.|How does the machine work?|Automatic or Semi-Automatic|------|yes|------|
