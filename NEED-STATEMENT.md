@@ -1,5 +1,5 @@
 # AUTOMATIC MASSAGING MACHINE
-## DEFINITION
+## PROBLEM DEFINITION
 As we are to be engineers we always have different ideas and mindsets regarding a solution to a problem. Here is our basic definition for our need statement.
 |SR.NO|DEFINITION|
 |-----|----------|
