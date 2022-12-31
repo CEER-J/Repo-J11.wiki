@@ -1,4 +1,5 @@
 # PUGH CHART
+
 | SR.NO | DESIGN OBJECTIVES | WEIGHTAGE | SUDEEP | SPANDANA | SANIKA(Reference) | RAHUL |
 |1.|Safety|1|++|+| | |
 |2.|Ease of use|3|++|++| | |
