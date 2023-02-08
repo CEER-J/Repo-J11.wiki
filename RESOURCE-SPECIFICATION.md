@@ -19,6 +19,6 @@
 ###  FOR TORQUE OF 0.6 N-cm we need a DC motor of 500rpm.
 ###  Therefore a 12 volt adapter is used in our project.
 # POWER CALCULATION
- ## |MOTOR|QUANTITY|CURRENT|
+    |MOTOR|QUANTITY|CURRENT|
     |-----|--------|-------|
     |500RPM|2|2A|
