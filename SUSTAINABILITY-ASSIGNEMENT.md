@@ -13,7 +13,13 @@ SI.No | Consumables | L(m) | W(m) | Weight(Kg) | Volume (m^3) | Quantity | Total
 
 
 
-Total volume (m^3) | Unit embodied energy MJ/KG | Unit embodied energy MJ/m^3 | Total embodied energy|
--------------------|----------------------------|-----------------------------|----------------------|
-
+|Sl no.|Total volume (m^3) | Unit embodied energy MJ/KG | Unit embodied energy MJ/m^3 | Total embodied energy|
+|------|-------------------|----------------------------|-----------------------------|----------------------|
+|1|
+|2|
+|3|
+|4|
+|5|
+|6|
+|7|
 
